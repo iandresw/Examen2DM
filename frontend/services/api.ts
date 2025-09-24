@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:3000"; // tu json-server o backend
+const API_URL = "http://localhost:5000"; 
 
 export const getProductos = async () => {
   const res = await axios.get(`${API_URL}/productos`);

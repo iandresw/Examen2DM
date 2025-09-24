@@ -58,9 +58,9 @@ export class ProductoController {
 
   delete = async (req, res) => {
     try {
-      const { nombre } = req.params;
+      const { id } = req.params;
       const result = await this.producto.destroy({
-        where: { nombre: nombre },
+        where: { id: id },
       });
 
       if (result === 0) {

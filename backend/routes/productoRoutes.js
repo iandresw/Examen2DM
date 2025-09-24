@@ -1,12 +1,12 @@
 import { Router } from "express";
-import { ProductoController } from "../controller/productoContreoller";
+import { ProductoController } from "../controller/productoContreoller.js";
 
 export const createProductoRouter = () => {
   const productoRouter = Router();
   const productoController = new ProductoController();
   productoRouter.get("/", productoController.getProductos);
   productoRouter.post("/", productoController.crear);
-  productoRouter.delete("/numPages", productoController.delete);
+  productoRouter.delete("/:id", productoController.delete);
 
   return productoRouter;
 };
